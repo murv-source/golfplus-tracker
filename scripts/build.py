@@ -42,6 +42,7 @@ PRETTY = {
     'royalportrushdunlucelinks': 'Royal Portrush Dunluce Links', 'sweetensilluminati': 'Sweetens Cove Illuminati',
     'omnilacostanorth': 'Omni La Costa North', 'tearainorth': 'Te Arai North', 'tearaisouth': 'Te Arai South',
     'kapalua': 'Kapalua Plantation', 'medinah3': 'Medinah No. 3', 'savemuny': 'Save Muny', 'bellerive': 'Bellerive', 'castlelinks': 'Castle Links',
+    'ozarksnational': 'Ozarks National',
 }
 PT = timezone(timedelta(hours=-8))
 HP = {}  # good enough for date bucketing of 8 AM PT rounds
