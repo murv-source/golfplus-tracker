@@ -78,3 +78,8 @@ royalportrushdunlucelinks|back|4.5.3.4.4.3.5.4.4.4.5.5.3.4.4.3.4.4
 castle links|middle|4.5.3.4.4.4.3.4.5.4.4.5.4.3.4.4.3.5
 spyglasshill|back|5.4.3.4.3.4.5.4.4.4.5.3.4.5.3.4.4.4
 olympiafields|middle-split|5.4.4.4.4.3.4.3.4.4.4.4.3.4.5.3.4.4
+ozarksnational|back|5.3.4.4.4.3.5.3.5.4.5.3.4.4.4.4.3.4
+royalportrushvalleylinks|middle|5.3.4.5.4.3.4.5.3.4.4.5.4.5.3.4.3.4
+medinah|middle|5.4.5.4.4.5.3.4.3.4.4.4.3.5.4.3.4.4
+kapalua|middle|4.3.4.4.5.4.4.3.5.4.3.4.4.4.5.4.4.5
+dynasty|middle|4.4.3.4.5.4.3.5.4.4.4.4.3.5.4.4.3.5
