@@ -1,5 +1,6 @@
 """Parse Roger's VR Golf Past Results page (text) into match records."""
 import re, json, sys, html
+from datetime import date
 MONTHS={m:i for i,m in enumerate(['January','February','March','April','May','June','July','August','September','October','November','December'],1)}
 DATE=re.compile(r'^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s+([A-Z][a-z]+)\s+(\d{1,2})(?:,\s*(.*))?$')
 RES=re.compile(r'^(T?)(\d)(?:st|nd|rd|th):\s*(.+?)\s*\(([+-]?\d+|E)\)\s*(.*)$')
@@ -8,14 +9,23 @@ def to_text(raw):
     s=re.sub(r'(?is)<(script|style).*?</\1>','',raw)
     s=re.sub(r'(?i)<br\s*/?>|</p>|</h\d>|</li>|</div>','\n',s)
     return html.unescape(re.sub(r'<[^>]+>','',s))
+def infer_year(dow,month,day):
+    """Year for a date listed above the first year heading: the one nearest today whose weekday matches."""
+    today=date.today(); best=None
+    for y in range(today.year-3,today.year+4):
+        try: d=date(y,month,day)
+        except ValueError: continue
+        if d.strftime('%A')==dow and (best is None or abs(d-today)<abs(best-today)): best=d
+    return best.year if best else None
 def parse(text):
     lines=[l.strip() for l in text.split('\n')]
     year=None; out=[]; cur=None
     for l in lines:
         if re.fullmatch(r'20\d\d',l): year=int(l); continue
         m=DATE.match(l)
-        if m and year:
-            cur={'date':f"{year}-{MONTHS[m.group(2)]:02d}-{int(m.group(3)):02d}",'time':m.group(4) or '','course':None,'tees':None,'pins':None,'results':[],'notes':[]}
+        y=(year or infer_year(m.group(1),MONTHS[m.group(2)],int(m.group(3)))) if m else None
+        if y:
+            cur={'date':f"{y}-{MONTHS[m.group(2)]:02d}-{int(m.group(3)):02d}",'time':m.group(4) or '','course':None,'tees':None,'pins':None,'results':[],'notes':[]}
             out.append(cur); continue
         if cur is None or not l: continue
         if cur['course'] is None: cur['course']=l; continue

@@ -430,3 +430,6 @@ grp|99bcee47-7c75-444a-9864-c10b3e52e4de|2026-12-10T22:14:14.020Z|pinehurst2|18 
 grp|99bcee47-7c75-444a-9864-c10b3e52e4de|2026-12-10T22:14:14.020Z|pinehurst2|18 holes|amateur|jerry1025.2022|784296|1||4.5.4.5.3.4.4.4.3.4.4.4.3.4.3.5.4.4|71|-1|back|easy
 grp|38d7dfc9-3025-4472-b837-f2e9398ca474|2026-12-05T18:36:29.286Z|pinehurst2|18 holes|amateur|JeffFinman|2029605|2||5.5.5.5.6.3.5.4.5.7.5.4.5.7.2.4.3.4|84|12|back|easy
 grp|38d7dfc9-3025-4472-b837-f2e9398ca474|2026-12-05T18:36:29.286Z|pinehurst2|18 holes|amateur|jerry1025.2022|784296|1||5.4.3.4.5.3.4.6.3.5.3.5.4.5.3.6.4.4|76|4|back|easy
+grp|351dc9d3-bf3f-440d-8bef-43acf89b7857|2027-01-01T18:09:39.604Z|castlepines|18 holes|amateur|RogerK9|457748|1||4.4.4.4.4.5.2.4.4.4.2.4.4.4.3.2.5.5|68|-4|middle|easy
+grp|351dc9d3-bf3f-440d-8bef-43acf89b7857|2027-01-01T18:09:39.604Z|castlepines|18 holes|amateur|jerry1025.2022|784296|3||5.4.3.3.4.5.3.5.4.4.3.4.4.4.3.3.5.4|70|-2|middle|easy
+grp|351dc9d3-bf3f-440d-8bef-43acf89b7857|2027-01-01T18:09:39.604Z|castlepines|18 holes|amateur|murv500|815081|2||4.3.4.4.4.3.3.5.4.4.3.3.4.4.3.3.6.5|69|-3|middle|easy
